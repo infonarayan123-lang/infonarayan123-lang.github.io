@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.narayan.healthloksewa",
+        "sha256_cert_fingerprints": ["DA:00:AF:5A:23:97:AF:12:B3:C5:EC:EB:73:D8:92:E2:EB:E8:A7:74:E8:8D:15:AF:D0:50:B7:72:A3:13:80:3F"]
+      }
+    }]
